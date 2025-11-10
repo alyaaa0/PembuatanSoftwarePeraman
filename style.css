@@ -1,0 +1,55 @@
+/* Gaya umum halaman */
+body {
+    background-color: #f8f9fa;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Kartu utama */
+.card {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Header kartu */
+.card-header {
+    background: linear-gradient(45deg, #007bff, #0056b3);
+}
+
+/* Paragraf info */
+.info-text {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Tombol utama */
+.btn-success {
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+/* Tabel hasil */
+.table th,
+.table td {
+    vertical-align: middle;
+}
+
+.table {
+    font-size: 0.95rem;
+}
+
+/* Alert hasil */
+.alert-info {
+    background-color: #e9f6ff;
+    border-color: #b6e0ff;
+}
+
+/* Responsive layout */
+@media (max-width: 576px) {
+    .card-header h4 {
+        font-size: 1.1rem;
+    }
+
+    .info-text {
+        font-size: 0.9rem;
+    }
+}
